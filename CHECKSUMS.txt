@@ -1,0 +1,5 @@
+# SHA256 de los artefactos de la release v1.0.0
+# SHA256 of the v1.0.0 release assets
+#------------------------------------------------------------
+d6cf80e510ee286e358429d4a8d4b242bc045f6337ba6d0c1457ab4b93ec0949  sc_photo_management_win_lin_v1.0.0.zip
+b06e4d3392468bdd1cdd9af37c1846baabf471c1d64450ae3058585d22576417  install_photo_management.ps1
